@@ -150,9 +150,9 @@ export default function PromoAdModal({
           <X className="w-4 h-4 sm:w-6 sm:h-6" />
         </button>
 
-        <div className="p-3.5 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-3.5 sm:gap-7 lg:gap-8 items-center">
+        {/* <div className="p-3.5 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-3.5 sm:gap-7 lg:gap-8 items-center"> */}
           {/* Left Column */}
-          <div className="lg:col-span-7 flex flex-col items-start gap-2 sm:gap-5 pr-8 sm:pr-10 lg:pr-0">
+          {/* <div className="lg:col-span-7 flex flex-col items-start gap-2 sm:gap-5 pr-8 sm:pr-10 lg:pr-0">
             {badgeText && (
               <span className="inline-block bg-[#fdc41f] text-[#1a1450] rounded-full px-2.5 py-0.5 sm:px-4 sm:py-1.5 text-[10px] sm:text-sm font-black tracking-wide uppercase">
                 {badgeText}
@@ -179,10 +179,10 @@ export default function PromoAdModal({
               <p className="text-xs sm:text-2xl font-semibold text-white/95">
                 {tagline}
               </p>
-            )}
+            )} */}
 
             {/* Gold Date & Venue Card */}
-            <div className="w-full sm:w-auto max-w-full bg-[#fdc41f] text-[#1a1450] rounded-[12px] sm:rounded-[18px] px-3 py-2 sm:px-5 sm:py-4 flex flex-col gap-0.5 sm:gap-1 shadow-md">
+            {/* <div className="w-full sm:w-auto max-w-full bg-[#fdc41f] text-[#1a1450] rounded-[12px] sm:rounded-[18px] px-3 py-2 sm:px-5 sm:py-4 flex flex-col gap-0.5 sm:gap-1 shadow-md">
               <div className="flex flex-wrap items-baseline gap-x-2.5 sm:gap-x-4 gap-y-0.5">
                 <span className="text-lg sm:text-4xl lg:text-[44px] font-black leading-none tracking-wider">
                   {dateText}
@@ -194,10 +194,10 @@ export default function PromoAdModal({
               <p className="text-[11px] sm:text-base font-extrabold leading-snug">
                 {venueText}
               </p>
-            </div>
+            </div> */}
 
             {/* Primary & Secondary Action Buttons */}
-            <div className="flex flex-wrap items-center gap-2 sm:gap-3 pt-0.5 sm:pt-1">
+            {/* <div className="flex flex-wrap items-center gap-2 sm:gap-3 pt-0.5 sm:pt-1">
               <Link
                 href={primaryCtaHref}
                 onClick={closeModal}
@@ -213,10 +213,10 @@ export default function PromoAdModal({
               >
                 {secondaryCtaLabel}
               </a>
-            </div>
+            </div> */}
 
             {/* Quick Links Row */}
-            <div className="flex flex-wrap items-center gap-x-4 sm:gap-x-6 gap-y-1 text-[11px] sm:text-base font-bold">
+            {/* <div className="flex flex-wrap items-center gap-x-4 sm:gap-x-6 gap-y-1 text-[11px] sm:text-base font-bold">
               <a
                 href={directionsHref}
                 target="_blank"
@@ -232,11 +232,11 @@ export default function PromoAdModal({
               >
                 See what we treat ↓
               </Link>
-            </div>
-          </div>
+            </div> */}
+          {/* </div> */}
 
           {/* Right Column: Consultant Card (Compact horizontal strip on mobile, full card on sm+) */}
-          {consultant && (
+          {/* {consultant && (
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="w-full sm:max-w-[360px] bg-white text-[#1a1450] rounded-[14px] sm:rounded-[22px] p-2.5 sm:p-4 flex flex-row sm:flex-col items-center sm:items-stretch gap-2.5 sm:gap-3 shadow-xl">
                 <div className="relative w-16 h-16 sm:w-full sm:h-auto sm:aspect-[4/3] shrink-0 rounded-[10px] sm:rounded-[14px] overflow-hidden bg-gray-100">
@@ -279,12 +279,12 @@ export default function PromoAdModal({
                 )}
               </div>
             </div>
-          )}
-        </div>
+          )} */}
+        {/* </div> */}
 
 
 
-         {/* <img src="/assets/orthopaedic/Flyer001.png"/> */}
+         <img src="/assets/orthopaedic/Signage.png"/>
       </div>
     </div>
   );
