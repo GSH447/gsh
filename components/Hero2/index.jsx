@@ -90,9 +90,9 @@ const overlayMap = {
    STATISTICS PANEL
 ───────────────────────────────────────────── */
 const statsData = [
-  { value: 20, suffix: "+", label: "Specialties" },
+  { value: 30, suffix: "+", label: "Specialties" },
   { value: 40, suffix: "+", label: "Caregivers" },
-  { value: 6,  suffix: "+", label: "Surgeries"  },
+  { value: 25,  suffix: "+", label: "Surgeries"  },
 ];
 
 function HeroStatistics() {

@@ -2,57 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 
-/* globals.css */
+/* globals.css
+   v2: Avenir/Besley @font-face rules and the forced heading font were removed.
+   Fonts now come from next/font (Playfair Display + Montserrat) in src/app/fonts.js,
+   and the site design system lives in src/styles/gsh.css. */
 
 html, body {
-  overflow-x: clip; /* Changed from hidden to clip to allow sticky to work */
-  /* overflow-x: hidden; */
-  scroll-behavior: smooth;
-  font-family: Arial, Helvetica, sans-serif;
-  width: 100%; 
-
+  overflow-x: clip; /* clip (not hidden) so sticky headers keep working */
+  width: 100%;
 }
 
-@font-face {
-  font-family: "Avenir";
-  src: url('/assets/fonts/AvenirLTStd/AvenirLTStd.ttf') format('truetype'),
-       url('/assets/fonts/AvenirLTStd/AvenirLTStd.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: block; /* Ensures text is hidden until font loads */
-}
-
-@font-face {
-  font-family: "AvenirBold";
-  src: url('/assets/fonts/AvenirLTStd/AvenirLTStd95Black.ttf') format('truetype'),
-       url('/assets/fonts/AvenirLTStd/AvenirLTStd95Black.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: block; /* Ensures text is hidden until font loads */
-}
-
-
-@font-face {
-  font-family: "Besley";
-  src: url('/assets/fonts/Besley/Besley.ttf') format('truetype'),
-       url('/assets/fonts/Besley/Besley.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: block; /* Ensures text is hidden until font loads */
-}
-
-@font-face {
-  font-family: "BesleyBold";
-  src: url('/assets/fonts/Besley/Besley.ttf') format('truetype'),
-       url('/assets/fonts/Besley/Besley.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: block; /* Ensures text is hidden until font loads */
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'BesleyBold' !important;
-}
 /* .container-1420 {
   border: 1px solid blue;
   width: 98% !important;
