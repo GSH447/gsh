@@ -29,7 +29,7 @@ export const LOGO = "/assets/brand/gracespring-hospitals-logo.png";
 export const STATS = [
   { n: 20, label: "Specialties" },
   { n: 40, label: "Caregivers" },
-  { n: 25, label: "Surgeries" },
+  { n: 25, label: "Surgeries", small: "Including Minimally invasive surgeries and Open heart operations" },
   { n: 790, label: "Clinical encounters", small: "Outpatient, emergency & inpatient" },
 ];
 export const STATS_NOTE = "Since opening in April 2026";
