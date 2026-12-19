@@ -26,12 +26,38 @@ export const IMG = (file) => `/assets/images/gsh-v2/${file}`;
 export const LOGO = "/assets/brand/gracespring-hospitals-logo.png";
 
 /** Banner statistics. Update the numbers here. */
+
+
 export const STATS = [
-  { n: 20, label: "Specialties" },
-  { n: 40, label: "Caregivers" },
-  { n: 25, label: "Surgeries", small: "Including Minimally invasive surgeries and Open heart operations" },
-  { n: 790, label: "Clinical encounters", small: "Outpatient, emergency & inpatient" },
+  {
+    n: 20,
+    label: "Specialties",
+    small: "A wide range of medical specialties",
+  },
+  {
+    n: 40,
+    label: "Caregivers",
+    small: "Dedicated healthcare professionals",
+  },
+  {
+    n: 25,
+    label: "Surgeries",
+    small:
+      "Including minimally invasive and open-heart operations",
+  },
+  {
+    n: 790,
+    label: "Clinical Encounters",
+    small: "Outpatient, emergency, and inpatient services",
+  },
 ];
+
+// export const STATS = [
+//   { n: 20, label: "Specialties" },
+//   { n: 40, label: "Caregivers" },
+//   { n: 25, label: "Surgeries", small: "Including Minimally invasive surgeries and Open heart operations" },
+//   { n: 790, label: "Clinical encounters", small: "Outpatient, emergency & inpatient" },
+// ];
 export const STATS_NOTE = "Since opening in April 2026";
 
 /** "Why Gracespring" tiles: [icon, title, text] */
