@@ -52,7 +52,7 @@ export const USPS = [
 export const FEATURED = [
   ["heart", "Heart Programme", "Open heart surgery for children and adults.", "heart-team.jpg", "30% 40%", ""],
   ["icu", "ICU & NICU", "Intensive care for adults, children and newborns.", "icu.jpg", "50% 65%", ""],
-  ["surgery", "Surgery & Endoscopy", "Minimal access surgery and our new endoscopy suite.", "theatre.jpg", "50% 50%", "New · Endoscopy"],
+  ["surgery", "Surgery & Endoscopy", "Minimal access surgery and our new endoscopy suite.", "colonoscopy.jpeg", "50% 50%", "New · Endoscopy"],
   ["maternity", "PrimeMaternity", "Consultant-led pregnancy, birth and newborn care.", "mother.jpg", "55% 20%", ""],
 ];
 

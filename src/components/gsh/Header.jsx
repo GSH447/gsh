@@ -92,7 +92,7 @@ export default function Header() {
       <header className="hd">
         <div className="wrap">
           <Link className="logo" href="/" aria-label="Gracespring Hospitals home">
-            <Image src={LOGO} alt="Gracespring Hospitals – Excellence in Care, Our Shared Path" width={103} height={56} priority />
+            <Image src={LOGO} alt="Gracespring Hospitals – Excellence in Care, Our Shared Path" width={203} height={76} priority />
           </Link>
 
           <nav className="mnav" aria-label="Main" ref={navRef}>
@@ -137,11 +137,25 @@ export default function Header() {
             </div>
           </nav>
 
+
           <div className="pills">
-            <Link className="c" href={ROUTES.contact}>Contact us</Link>
-            <a className="pt" href={CONTACT.portal}>Patient Portal</a>
-            <a className="f" href={CONTACT.foundation}>Gracespring Health Foundation</a>
+            <Link className="c" href={ROUTES.contact} target="_blank" rel="noopener noreferrer">Contact us</Link>
+            <a className="pt" href={CONTACT.portal} target="_blank" rel="noopener noreferrer">Patient Portal</a>
+            <a className="f" href={CONTACT.foundation} target="_blank" rel="noopener noreferrer" aria-label="Gracespring Health Foundation">
+                Gracespring Health Foundation
+            </a>
           </div>
+
+          {/* <div className="pills">
+            <Link className="c" href={ROUTES.contact}>Contact us</Link>
+            <a className="pt" href={CONTACT.portal} target="_blank" rel="noopener noreferrer">
+              Patient Portal
+            </a>
+            <a className="f" href={CONTACT.foundation} target="_blank" rel="noopener noreferrer">
+                 Gracespring Health Foundation
+            </a>
+          </div> */}
+
 
           <div className="mob">
             <a href={CONTACT.phoneTel} aria-label={`Call ${CONTACT.phoneDisplay}`}><Icon name="phone" color="currentColor" width={2.1} round={false} /></a>

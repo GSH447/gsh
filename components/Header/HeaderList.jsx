@@ -202,7 +202,7 @@ export default function Navbar() {
         </nav>
 
         {/* TOP LEVEL ACTION BUTTONS CONTAINER (Desktop & Ultra-wide Screen layout) */}
-        <div className=" flex flex-row items-center gap-2 2xl:gap-4 pl-4">
+        <div className="border-2 border-[red] flex flex-row items-center gap-2 2xl:gap-4 pl-4">
           <motion.button
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}

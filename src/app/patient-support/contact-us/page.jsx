@@ -27,11 +27,11 @@ export default function ContactPage() {
             </div>
           </div>
         </div>
-        <div className="wrap figs" style={{ marginTop: 32 }}>
+        <div className="border-2 border-[red] wrap figs" style={{ marginTop: 32 }}>
           <div><b style={{ fontSize: 22 }}><a href={CONTACT.phoneTel} style={{ color: "inherit", textDecoration: "none" }}>{CONTACT.phoneDisplay}</a></b><span>Phone &amp; WhatsApp, 24 hours</span></div>
-          <div><b style={{ fontSize: 18, wordBreak: "break-word" }}><a href={`mailto:${CONTACT.careEmail}`} style={{ color: "inherit", textDecoration: "none" }}>{CONTACT.careEmail}</a></b><span>Patient enquiries</span></div>
-          <div><b style={{ fontSize: 18, wordBreak: "break-word" }}><a href={`mailto:${CONTACT.adminEmail}`} style={{ color: "inherit", textDecoration: "none" }}>{CONTACT.adminEmail}</a></b><span>Administration</span></div>
-          <div><b style={{ fontSize: 22 }}>24/7</b><span>Emergency &amp; pharmacy · clinics by appointment</span></div>
+          <div><b style={{ fontSize: 15, wordBreak: "break-word" }}><a href={`mailto:${CONTACT.careEmail}`} style={{ color: "inherit", textDecoration: "none" }}>{CONTACT.careEmail}</a></b><span>Patient enquiries</span></div>
+          <div><b style={{ fontSize: 14, wordBreak: "break-word" }}><a href={`mailto:${CONTACT.adminEmail}`} style={{ color: "inherit", textDecoration: "none" }}>{CONTACT.adminEmail}</a></b><span>Administration</span></div>
+          <div><b style={{ fontSize: 30 }}>24/7</b><span>Emergency &amp; pharmacy · clinics by appointment</span></div>
         </div>
       </section>
     </main>
