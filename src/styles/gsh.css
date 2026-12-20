@@ -346,9 +346,65 @@ header.hd .wrap {
 .steps li{list-style:none;counter-increment:s;border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
 .steps li::before{content:counter(s);display:flex;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font:700 16px var(--serif);align-items:center;justify-content:center;margin-bottom:10px}
 .steps b{display:block;color:var(--deep)}.steps span{font-size:14px;color:var(--mut)}
+
+
 .cta{background:var(--navy);color:#fff;border-radius:20px;padding:clamp(26px,4vw,44px);display:grid;gap:20px;grid-template-columns:minmax(0,1.4fr) auto;align-items:center}
 .cta h2{color:#fff;font-size:clamp(24px,2.8vw,32px)}.cta p{color:#D9D5EE;margin-top:8px}
 @media (max-width:760px){.cta{grid-template-columns:1fr}}
+
+
+.cta {
+  background: var(--navy);
+  color: #fff;
+  border-radius: 20px;
+  padding: clamp(28px, 4vw, 48px);
+  display: grid;
+  gap: 24px 40px;
+  /* Give text most of the space and stop buttons from squeezing it */
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  /* Reset any rogue letter-spacing inherited from a parent */
+  letter-spacing: normal;
+}
+
+.cta h2 {
+  color: #fff;
+  font-size: clamp(24px, 2.8vw, 34px);
+  line-height: 1.15;
+  letter-spacing: -0.02em; /* Tight, modern heading look */
+  margin: 0;
+  text-wrap: balance;
+}
+
+.cta p {
+  color: #D9D5EE;
+  font-size: 16px;
+  line-height: 1.55;
+  letter-spacing: normal;
+  margin-top: 10px;
+  max-width: 52ch; /* Keeps lines at a comfortable reading length */
+}
+
+.cta .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.cta .btn {
+  letter-spacing: 0.01em; /* Clean, readable button text */
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .cta {
+    grid-template-columns: 1fr;
+  }
+  .cta .row {
+    justify-content: flex-start;
+  }
+}
 
 
 .pchero{background:var(--pc);color:#fff;position:relative;overflow:hidden}

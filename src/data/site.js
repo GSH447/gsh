@@ -32,12 +32,12 @@ export const STATS = [
   {
     n: 20,
     label: "Specialties",
-    // small: "A wide range of medical specialties",
+    small: "A wide range of medical specialties",
   },
   {
     n: 40,
     label: "Caregivers",
-    // small: "Dedicated healthcare professionals",
+    small: "Dedicated healthcare professionals",
   },
   {
     n: 25,
@@ -46,7 +46,7 @@ export const STATS = [
       "Including minimally invasive and open-heart operations",
   },
   {
-    n: 790,
+    n: 800,
     label: "Clinical Encounters",
     small: "Outpatient, emergency, and inpatient services",
   },
@@ -95,7 +95,7 @@ export const QUICK = [
 /** News cards: [routeId, date, title, summary, image] */
 export const NEWS = [
   ["news-three-hearts", "16 Dec 2026", "Three hearts repaired. Three families given renewed hope.", "Three free open-heart surgeries with Marine Platforms and GHCTF.", "marine-platforms.jpg"],
-  ["surgery", "Dec 2026", "Our new endoscopy suite is open", "Upper GI endoscopy, colonoscopy and sigmoidoscopy, now on site.", "theatre.jpg"],
+  ["surgery", "Dec 2026", "Our new endoscopy suite is open", "Upper GI endoscopy, colonoscopy and sigmoidoscopy, now on site.", "colonoscopy.jpeg"],
   ["primecheck-breast", "Oct 2026", "Breast cancer awareness: early detection saves lives", "PrimeCheck Breast brings surgeon review, imaging and biopsy into one visit.", "reception.jpg"],
 ];
 
