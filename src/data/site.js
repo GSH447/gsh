@@ -32,12 +32,12 @@ export const STATS = [
   {
     n: 20,
     label: "Specialties",
-    small: "A wide range of medical specialties",
+    // small: "A wide range of medical specialties",
   },
   {
     n: 40,
     label: "Caregivers",
-    small: "Dedicated healthcare professionals",
+    // small: "Dedicated healthcare professionals",
   },
   {
     n: 25,
