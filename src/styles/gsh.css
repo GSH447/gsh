@@ -777,3 +777,143 @@ header.hd .wrap {
     min-height: 64px;
   }
 }
+
+
+/* Shared button styles */
+.r,
+.wa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    text-decoration: none;
+    box-sizing: border-box;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.2s ease;
+}
+
+/* Emergency button */
+.r {
+    background-color: #dc2626;
+}
+
+/* WhatsApp button */
+.wa {
+    background-color: #15803d;
+}
+
+/* Text colours */
+.r span,
+.wa span,
+.r small,
+.wa small {
+    color: #ffffff;
+}
+
+/* Desktop hover effects */
+@media (hover: hover) {
+    .r:hover {
+        background-color: #b91c1c;
+    }
+
+    .wa:hover {
+        background-color: #166534;
+    }
+}
+
+/* Mobile touch feedback */
+.r:active {
+    background-color: #991b1b;
+}
+
+.wa:active {
+    background-color: #14532d;
+}
+
+/* Mobile phones */
+@media (max-width: 767px) {
+    .r,
+    .wa {
+        min-height: 150px;
+        border-radius: 0;
+        border: none;
+    }
+}
+
+/* Tablets and desktops */
+@media (min-width: 768px) {
+    .r,
+    .wa {
+        min-height: 85px;
+    }
+}
+
+/* Keyboard accessibility */
+.r:focus-visible,
+.wa:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: -4px;
+}
+
+@media (max-width: 767px) {
+
+    .r,
+    .wa {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        width: 100%;
+        max-width: none;
+        min-height: 64px;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        border: none;
+        border-radius: 12px;
+        box-sizing: border-box;
+        color: #ffffff;
+        text-decoration: none;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        transition: transform 0.15s ease,
+                    background-color 0.15s ease;
+    }
+
+    /* Emergency */
+    .r {
+        background-color: #c43237;
+    }
+
+    /* WhatsApp */
+    .wa {
+        background-color: #218c50;
+    }
+
+    /* Touch feedback */
+    .r:active {
+        background-color: #a9272c;
+        transform: scale(0.98);
+    }
+
+    .wa:active {
+        background-color: #176b3b;
+        transform: scale(0.98);
+    }
+
+    /* Text */
+    .r span,
+    .wa span,
+    .r small,
+    .wa small {
+        color: #ffffff;
+        margin: 0;
+        padding: 0;
+    }
+
+}

@@ -23,7 +23,7 @@ export default function HomePage() {
         </div>
         <div className="wrap">
           <div className="glass">
-            <span className="kick">Consultant-led multi-specialty hospital · Sangotedo, Lagos</span>
+            <span className="kick">Consultant-led multi-specialty hospital · Lekki-Ajah Corridor, Sangotedo, Lagos</span>
             <h1>Excellence in Care, Our Shared Path</h1>
             <p className="s">Open heart surgery, intensive care for adults and newborns, advanced theatres and same-day diagnostics, all in one hospital on the Lekki-Epe corridor.</p>
             <div className="row" style={{ marginTop: 28 }}>
@@ -104,8 +104,173 @@ export default function HomePage() {
             ))}
           </div>
           <div className="ebar">
-            <a className="r" href={CONTACT.phoneTel}><Icon name="phone" size={30} color="#fff" width={2} round={false} /><span>For emergencies, call {CONTACT.phoneDisplay}<small>Emergency and pharmacy open 24 hours, every day</small></span></a>
-            <a className="wa" href={CONTACT.whatsapp}><Icon name="whatsapp" size={30} color="#fff" width={2} round={false} /><span>Chat with us on WhatsApp<small>{CONTACT.phoneDisplay}</small></span></a>
+
+            <div className="grid grid-cols-1 gap-3 w-full md:contents">
+
+              {/* ================= EMERGENCY BUTTON ================= */}
+              <div>
+
+                <a
+                  className="r"
+                  href={CONTACT.phoneTel}
+                  aria-label={`Call emergency on ${CONTACT.phoneDisplay}`}
+                >
+
+                  {/* MOBILE PHONES ONLY */}
+                  <div
+                    className="
+                      grid grid-cols-[48px_1fr]
+                      items-center
+                      gap-3
+                      w-full
+                      px-4 py-2
+                      md:hidden
+                    "
+                  >
+
+                    {/* Emergency GIF */}
+                    <div className="flex items-center justify-center">
+                      <img
+                        src="/assets/images/emergency/emergencies.gif"
+                        className="w-11 h-11 object-contain"
+                        alt=""
+                        draggable={false}
+                      />
+                    </div>
+
+                    {/* Emergency text */}
+                    <div className="text-left">
+                      <span className="block text-sm font-bold leading-tight">
+                        For emergencies,
+                      </span>
+
+                      <span className="block text-base font-bold leading-tight">
+                        Call {CONTACT.phoneDisplay}
+                      </span>
+                    </div>
+
+                  </div>
+
+
+                  {/* TABLETS AND DESKTOPS ONLY */}
+                  <div className="hidden md:flex items-center">
+
+                    <div className="flex">
+
+                      <div className="my-auto">
+                        <Icon
+                          name="phone"
+                          size={40}
+                          color="#fff"
+                          width={2}
+                          round={false}
+                        />
+                      </div>
+
+                      <div className="my-auto">
+                        <span>
+                          For emergencies, call {CONTACT.phoneDisplay}
+
+                          <small className="block">
+                            Emergency and pharmacy open 24 hours, every day
+                          </small>
+                        </span>
+                      </div>
+
+                    </div>
+
+                    <div className="my-auto">
+                      <img
+                        src="/assets/images/emergency/emergencies.gif"
+                        className="w-10 h-10 mx-auto"
+                        alt=""
+                      />
+                    </div>
+
+                  </div>
+
+                </a>
+
+              </div>
+
+
+              {/* ================= WHATSAPP BUTTON ================= */}
+              <div>
+
+                <a
+                  className="wa"
+                  href={CONTACT.whatsapp}
+                  aria-label="Chat with us on WhatsApp"
+                >
+
+                  {/* MOBILE PHONES ONLY */}
+                  <div
+                    className="
+                      grid grid-cols-[48px_1fr]
+                      items-center
+                      gap-3
+                      w-full
+                      px-4 py-2
+                      md:hidden
+                    "
+                  >
+
+                    {/* WhatsApp GIF */}
+                    <div className="flex items-center justify-center">
+                      <img
+                        src="/assets/images/emergency/Whatsap-Icon-Animation.gif"
+                        className="w-11 h-11 object-contain"
+                        alt=""
+                        draggable={false}
+                      />
+                    </div>
+
+                    {/* WhatsApp text */}
+                    <div className="text-left">
+                      <span className="block text-base font-bold leading-tight">
+                        Chat with us on WhatsApp
+                      </span>
+
+                      <small className="block text-sm leading-tight">
+                        {CONTACT.phoneDisplay}
+                      </small>
+                    </div>
+
+                  </div>
+
+
+                  {/* TABLETS AND DESKTOPS ONLY */}
+                  <div className="hidden md:contents">
+
+
+                      <img
+                        src="/assets/images/emergency/Whatsap-Icon-Animation.gif"
+                        className="w-11 h-11 object-contain"
+                        alt=""
+                        draggable={false}
+                      />
+
+                    {/* <Icon
+                      name="whatsapp"
+                      size={30}
+                      color="#fff"
+                      width={2}
+                      round={false}
+                    /> */}
+
+                    <span>
+                      Chat with us on WhatsApp
+                      <small>{CONTACT.phoneDisplay}</small>
+                    </span>
+
+                  </div>
+
+                </a>
+
+              </div>
+
+            </div>
+
           </div>
         </div>
       </section>

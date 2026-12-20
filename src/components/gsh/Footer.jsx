@@ -7,7 +7,7 @@ import Strip from "./Strip";
 
 const SVC = [["child-immunisation", "Child immunisation"], ["heart", "Heart Programme"], ["cardiac-devices", "Pacemakers & ICDs"],
   ["vascular", "Vascular service"], ["maternity", "PrimeMaternity"], ["icu", "ICU & NICU"], ["surgery", "Surgery & endoscopy"],
-  ["dialysis", "Dialysis"], ["obstetrics", "Maternity"], ["general-paediatrics", "Paediatrics"], [ "gastroenterology", "internal medicine"], ["services", "All services"]];
+  ["dialysis", "Dialysis"], ["fertility", "Maternity"], ["paediatrics", "Paediatrics"], [ "gastroenterology", "internal medicine"], ["services", "All services"]];
 
 export default function Footer() {
   const year = 2026;

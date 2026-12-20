@@ -19,10 +19,10 @@ export const metadata = {
     template: "%s · Gracespring Hospitals",
   },
   description:
-    "Consultant-led multi-specialty hospital in Sangotedo, Lekki-Epe corridor, Lagos. Open heart surgery, ICU and NICU, advanced theatres, endoscopy, dialysis, PrimeCheck health checks, PrimeMaternity and 24/7 emergency care.",
+    "Consultant-led multi-specialty hospital in Sangotedo, Lekki-Ajah Corridor, Sangotedo, Lagos. Open heart surgery, ICU and NICU, advanced theatres, endoscopy, dialysis, PrimeCheck health checks, PrimeMaternity and 24/7 emergency care.",
   applicationName: "Gracespring Hospitals",
   keywords: [
-    "Gracespring Hospitals", "hospital in Sangotedo", "hospital Lekki", "Lekki-Epe hospital", "open heart surgery Lagos",
+    "Gracespring Hospitals", "hospital in Sangotedo", "hospital Lekki",  "Lekki-Ajah Corridor, Sangotedo", "Lekki-Epe hospital", "open heart surgery Lagos",
     "ICU Lagos", "NICU Lekki", "dialysis Lekki", "health check Lagos", "PrimeCheck", "PrimeMaternity", "maternity Lekki",
     "endoscopy Lagos", "colonoscopy Lagos", "pacemaker Lagos", "child immunisation Lekki",
   ],
@@ -62,7 +62,7 @@ const hospitalLd = {
   address: {
     "@type": "PostalAddress",
     streetAddress: "Block 3, Plot 32, Ajayi Apata Estate, Sangotedo",
-    addressLocality: "Lekki, Eti-Osa",
+    addressLocality: "Lekki-Ajah Corridor, Sangotedo",
     addressRegion: "Lagos",
     addressCountry: "NG",
   },
