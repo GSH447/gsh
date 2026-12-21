@@ -3,6 +3,7 @@ import Image from "next/image";
 import Stats from "@/components/gsh/Stats";
 import Icon from "@/components/gsh/Icon";
 import NewsCard from "@/components/gsh/NewsCard";
+import { HomeSearch } from "@/components/gsh/SiteSearch";
 import { PcWordmark } from "@/components/gsh/PcMark";
 import { CONTACT, FEATURED, IMG, NEWS, QUICK, USPS } from "@/data/site";
 import { ROUTES, helpChooseHref, href, programmeHref, supportHref } from "@/data/routes";
@@ -34,6 +35,7 @@ export default function HomePage() {
         </div>
       </div>
 
+      <HomeSearch />
       <Stats />
 
       <section className="wrap pcs" aria-label="PrimeCheck health checks">

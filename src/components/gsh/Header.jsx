@@ -100,8 +100,13 @@ export default function Header() {
               {btn("about", "About Us")}
               <div className={`dd${open === "about" ? " open" : ""}`} id="dd-about">
                 <Link href={ROUTES.about} onClick={close}>Who we are<span>Vision, mission &amp; CIRCLE values</span></Link>
+
                 <Link href={ROUTES["about-team"]} onClick={close}>How we are organised<span>Leadership &amp; directorates</span></Link>
+
+                <Link href={ROUTES.clinicians} onClick={close}>Our clinicians<span>Lead clinicians &amp; their services</span></Link>
+
                 <Link href={ROUTES["about-foundation"]} onClick={close}>Gracespring Health Foundation<span>Our charitable arm</span></Link>
+                
               </div>
             </div>
             <div>
@@ -175,7 +180,10 @@ export default function Header() {
               </div>
               <Link className="solo" href="/">Home</Link>
               <details><summary>About Us</summary>
-                <Link href={ROUTES.about}>Who we are</Link><Link href={ROUTES["about-team"]}>How we are organised</Link><Link href={ROUTES["about-foundation"]}>Gracespring Health Foundation</Link>
+                <Link href={ROUTES.about}>Who we are</Link>
+                <Link href={ROUTES["about-team"]}>How we are organised</Link>
+                <Link href={ROUTES.clinicians}>Our clinicians</Link>
+                <Link href={ROUTES["about-foundation"]}>Gracespring Health Foundation</Link>
               </details>
               <details><summary>Services</summary>
                 <Link href={ROUTES.services}><b>All services</b></Link>

@@ -12,6 +12,7 @@ export const ROUTES = {
   about: "/who-we-are/about-us",
   "about-foundation": "/who-we-are/about-us#health-foundation",
   "about-team": "/who-we-are/about-us#how-we-are-organised",
+  clinicians: "/who-we-are/our-clinicians",
   news: "/news-and-media",
   "news-three-hearts": "/news-and-media/three-hearts-repaired",
   support: "/patient-support",
@@ -25,6 +26,7 @@ export const ROUTES = {
 
   // Surgical services
   surgery: "/services/surgical-services/general-surgery",
+  thoracic: "/services/surgical-services/thoracic-surgery",
   "cardiac-devices": "/services/surgical-services/cardiac-implantable-devices",
   vascular: "/services/surgical-services/vascular-surgery",
   "breast-thyroid": "/services/surgical-services/breast-and-thyroid-surgery",
